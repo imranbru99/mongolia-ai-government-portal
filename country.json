@@ -1,0 +1,565 @@
+{
+  "name": "Mongolia",
+  "slug": "mongolia",
+  "iso2": "MN",
+  "accent": "#C4272F",
+  "capital": "Ulaanbaatar",
+  "officialName": "Mongolia",
+  "tagline": "Ulaanbaatar desks under an acting presidency and the Uchral government",
+  "population": "≈3.5 million",
+  "departmentsOnline": 8,
+  "languages": [
+    "Mongolian"
+  ],
+  "heroVariant": "split",
+  "valueProps": [
+    "The acting presidency is stated plainly",
+    "Health-insurance steps written for the Ministry of Health",
+    "Aimag, sum, and bag routing for Ulaanbaatar, Erdenet, and Khovd"
+  ],
+  "priorityServices": [
+    "health",
+    "education-science",
+    "finance",
+    "labour-social",
+    "food-agriculture",
+    "road-transport"
+  ],
+  "nationalFocus": "Saying the presidency is acting, and still routing health-insurance and school files to the Ulaanbaatar ministry that holds them.",
+  "geo": {
+    "levels": [
+      "Aimag",
+      "Sum",
+      "Bag"
+    ],
+    "regions": [
+      {
+        "name": "Ulaanbaatar",
+        "districts": [
+          {
+            "name": "Sukhbaatar",
+            "areas": [
+              "Sukhbaatar",
+              "1st khoroo",
+              "Small Ring"
+            ]
+          },
+          {
+            "name": "Bayanzurkh",
+            "areas": [
+              "Bayanzurkh",
+              "13th khoroo",
+              "Amgalan"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Töv",
+        "districts": [
+          {
+            "name": "Zuunmod",
+            "areas": [
+              "Zuunmod",
+              "Nalaikh edge",
+              "Gachuurt"
+            ]
+          },
+          {
+            "name": "Erdene",
+            "areas": [
+              "Erdene",
+              "Terelj",
+              "Bagakhangai"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Selenge",
+        "districts": [
+          {
+            "name": "Sukhbaatar sum",
+            "areas": [
+              "Sukhbaatar",
+              "Shaamar",
+              "Altanbulag"
+            ]
+          },
+          {
+            "name": "Erdenet",
+            "areas": [
+              "Erdenet",
+              "Bayan-Undur",
+              "Jargalant"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Khovd",
+        "districts": [
+          {
+            "name": "Khovd",
+            "areas": [
+              "Khovd",
+              "Buyant",
+              "Jargalant"
+            ]
+          },
+          {
+            "name": "Mankhan",
+            "areas": [
+              "Mankhan",
+              "Zereg",
+              "Duut"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ömnögovi",
+        "districts": [
+          {
+            "name": "Dalanzadgad",
+            "areas": [
+              "Dalanzadgad",
+              "Gurvansaikhan",
+              "Khanbogd"
+            ]
+          },
+          {
+            "name": "Khanbogd",
+            "areas": [
+              "Khanbogd",
+              "Tsogttsetsii",
+              "Manlai"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Arkhangai",
+        "districts": [
+          {
+            "name": "Tsetserleg",
+            "areas": [
+              "Tsetserleg",
+              "Erdenebulgan",
+              "Ikh Tamir"
+            ]
+          },
+          {
+            "name": "Tariat",
+            "areas": [
+              "Tariat",
+              "Khorgo",
+              "Chuluut"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary republic currently with an acting president. The prime minister leads the cabinet. The presidency is marked as acting on the current heads list.",
+  "executive": "Sandagiin Byambatsogt is acting president. Prime Minister Nyam-Osoryn Uchral leads the government. Verified 2 December 2026. The presidency is acting, and the ministries below are the ones that still administer services.",
+  "repoDescription": "Mongolia citizen desk for Prime Minister Nyam-Osoryn Uchral's government under acting president Sandagiin Byambatsogt, including the Ministry of Health.",
+  "sources": [
+    "https://www.gov.mn/",
+    "https://en.wikipedia.org/wiki/Government_of_Mongolia"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health",
+      "icon": "Stethoscope",
+      "description": "The Ministry of Health runs public hospitals and the health-insurance fund Residents of Mongolia use Ministry of Health for this work.",
+      "services": [
+        {
+          "name": "Health insurance status",
+          "description": "A resident checks health-insurance contributions Residents of Mongolia file this with Ministry of Health."
+        },
+        {
+          "name": "Family clinic attachment",
+          "description": "A household attaches to a family clinic Residents of Mongolia file this with Ministry of Health."
+        },
+        {
+          "name": "Hospital referral",
+          "description": "A family clinic refers a patient to a public hospital Residents of Mongolia file this with Ministry of Health."
+        }
+      ],
+      "commonIssues": [
+        "In Mongolia, which counter accepts Health insurance status when the applicant lives outside the main city",
+        "A Family clinic attachment file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Hospital referral after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Health insurance status packet, matching the civil identity record.",
+        "Scan Family clinic attachment supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Health insurance status",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A resident checks health-insurance contributions Residents of Mongolia file this with Ministry of Health."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Health insurance status form must match the identity document Mongolia already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Health insurance status at Ministry of Health and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education-science",
+      "name": "Ministry of Education and Science",
+      "icon": "GraduationCap",
+      "description": "Education and Science runs schools and university policy Residents of Mongolia use Ministry of Education and Science for this work.",
+      "services": [
+        {
+          "name": "School place",
+          "description": "Parents seek a place in a public school Residents of Mongolia file this with Ministry of Education and Science."
+        },
+        {
+          "name": "General examination result",
+          "description": "A pupil requests a general examination result Residents of Mongolia file this with Ministry of Education and Science."
+        },
+        {
+          "name": "University enrollment",
+          "description": "An admitted student enrolls at a public university Residents of Mongolia file this with Ministry of Education and Science."
+        }
+      ],
+      "commonIssues": [
+        "In Mongolia, which counter accepts School place when the applicant lives outside the main city",
+        "A General examination result file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on University enrollment after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the School place packet, matching the civil identity record.",
+        "Scan General examination result supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "School place",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Parents seek a place in a public school Residents of Mongolia file this with Ministry of Education and Science."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the School place form must match the identity document Mongolia already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge School place at Ministry of Education and Science and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance",
+      "icon": "Banknote",
+      "description": "The Ministry of Finance collects taxes through the tax authority Residents of Mongolia use Ministry of Finance for this work.",
+      "services": [
+        {
+          "name": "Tax registration",
+          "description": "A person or business registers with the tax authority Residents of Mongolia file this with Ministry of Finance."
+        },
+        {
+          "name": "Income declaration",
+          "description": "A taxpayer files the income declaration Residents of Mongolia file this with Ministry of Finance."
+        },
+        {
+          "name": "E-barimt receipt query",
+          "description": "A business asks about the e-barimt receipt system Residents of Mongolia file this with Ministry of Finance."
+        }
+      ],
+      "commonIssues": [
+        "In Mongolia, which counter accepts Tax registration when the applicant lives outside the main city",
+        "A Income declaration file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on E-barimt receipt query after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Tax registration packet, matching the civil identity record.",
+        "Scan Income declaration supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Tax registration",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A person or business registers with the tax authority Residents of Mongolia file this with Ministry of Finance."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Tax registration form must match the identity document Mongolia already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Tax registration at Ministry of Finance and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "labour-social",
+      "name": "Ministry of Labor and Social Protection",
+      "icon": "HandHeart",
+      "description": "Labor and Social Protection pays pensions and social welfare Residents of Mongolia use Ministry of Labor and Social Protection for this work.",
+      "services": [
+        {
+          "name": "Pension file",
+          "description": "An insured person opens a pension file Residents of Mongolia file this with Ministry of Labor and Social Protection."
+        },
+        {
+          "name": "Welfare benefit",
+          "description": "A household applies for a welfare benefit Residents of Mongolia file this with Ministry of Labor and Social Protection."
+        },
+        {
+          "name": "Unemployment registration",
+          "description": "A job seeker registers at the labor office Residents of Mongolia file this with Ministry of Labor and Social Protection."
+        }
+      ],
+      "commonIssues": [
+        "In Mongolia, which counter accepts Pension file when the applicant lives outside the main city",
+        "A Welfare benefit file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Unemployment registration after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Pension file packet, matching the civil identity record.",
+        "Scan Welfare benefit supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Pension file",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "An insured person opens a pension file Residents of Mongolia file this with Ministry of Labor and Social Protection."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Pension file form must match the identity document Mongolia already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Pension file at Ministry of Labor and Social Protection and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "food-agriculture",
+      "name": "Ministry of Food, Agriculture and Light Industry",
+      "icon": "Wheat",
+      "description": "This ministry covers herders, crops, and light industry Residents of Mongolia use Ministry of Food, Agriculture and Light Industry for this work.",
+      "services": [
+        {
+          "name": "Herder registration",
+          "description": "A herder updates the livestock registration Residents of Mongolia file this with Ministry of Food, Agriculture and Light Industry."
+        },
+        {
+          "name": "Livestock insurance",
+          "description": "A herder asks about index-based livestock insurance Residents of Mongolia file this with Ministry of Food, Agriculture and Light Industry."
+        },
+        {
+          "name": "Crop support",
+          "description": "A farmer asks which crop support is open Residents of Mongolia file this with Ministry of Food, Agriculture and Light Industry."
+        }
+      ],
+      "commonIssues": [
+        "In Mongolia, which counter accepts Herder registration when the applicant lives outside the main city",
+        "A Livestock insurance file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Crop support after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Herder registration packet, matching the civil identity record.",
+        "Scan Livestock insurance supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Herder registration",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A herder updates the livestock registration Residents of Mongolia file this with Ministry of Food, Agriculture and Light Industry."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Herder registration form must match the identity document Mongolia already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Herder registration at Ministry of Food, Agriculture and Light Industry and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "road-transport",
+      "name": "Ministry of Road and Transport Development",
+      "icon": "Bus",
+      "description": "Road and Transport Development licenses drivers and vehicles Residents of Mongolia use Ministry of Road and Transport Development for this work.",
+      "services": [
+        {
+          "name": "Driving licence",
+          "description": "Drivers renew a driving licence Residents of Mongolia file this with Ministry of Road and Transport Development."
+        },
+        {
+          "name": "Vehicle inspection",
+          "description": "Owners present a vehicle for inspection Residents of Mongolia file this with Ministry of Road and Transport Development."
+        },
+        {
+          "name": "Road damage report",
+          "description": "A sum reports a failed road Residents of Mongolia file this with Ministry of Road and Transport Development."
+        }
+      ],
+      "commonIssues": [
+        "In Mongolia, which counter accepts Driving licence when the applicant lives outside the main city",
+        "A Vehicle inspection file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Road damage report after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Driving licence packet, matching the civil identity record.",
+        "Scan Vehicle inspection supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Driving licence",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Drivers renew a driving licence Residents of Mongolia file this with Ministry of Road and Transport Development."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Driving licence form must match the identity document Mongolia already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Driving licence at Ministry of Road and Transport Development and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "energy",
+      "name": "Ministry of Energy",
+      "icon": "Zap",
+      "description": "The Ministry of Energy sets policy for the power companies Residents of Mongolia use Ministry of Energy for this work.",
+      "services": [
+        {
+          "name": "Power connection",
+          "description": "A household applies for a power connection Residents of Mongolia file this with Ministry of Energy."
+        },
+        {
+          "name": "Tariff notice",
+          "description": "A subscriber checks the residential tariff notice Residents of Mongolia file this with Ministry of Energy."
+        },
+        {
+          "name": "Outage report",
+          "description": "A khoroo reports an outage Residents of Mongolia file this with Ministry of Energy."
+        }
+      ],
+      "commonIssues": [
+        "In Mongolia, which counter accepts Power connection when the applicant lives outside the main city",
+        "A Tariff notice file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Outage report after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Power connection packet, matching the civil identity record.",
+        "Scan Tariff notice supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Power connection",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A household applies for a power connection Residents of Mongolia file this with Ministry of Energy."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Power connection form must match the identity document Mongolia already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Power connection at Ministry of Energy and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "digital",
+      "name": "Ministry of Digital Development, Innovation and Communications",
+      "icon": "Radio",
+      "description": "This ministry runs digital identity and e-Mongolia services Residents of Mongolia use Ministry of Digital Development, Innovation and Communications for this work.",
+      "services": [
+        {
+          "name": "E-Mongolia login",
+          "description": "A resident opens an e-Mongolia account Residents of Mongolia file this with Ministry of Digital Development, Innovation and Communications."
+        },
+        {
+          "name": "Digital signature",
+          "description": "A user obtains a digital signature Residents of Mongolia file this with Ministry of Digital Development, Innovation and Communications."
+        },
+        {
+          "name": "Failed e-service report",
+          "description": "A resident reports a failed e-Mongolia service Residents of Mongolia file this with Ministry of Digital Development, Innovation and Communications."
+        }
+      ],
+      "commonIssues": [
+        "In Mongolia, which counter accepts E-Mongolia login when the applicant lives outside the main city",
+        "A Digital signature file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Failed e-service report after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the E-Mongolia login packet, matching the civil identity record.",
+        "Scan Digital signature supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "E-Mongolia login",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A resident opens an e-Mongolia account Residents of Mongolia file this with Ministry of Digital Development, Innovation and Communications."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the E-Mongolia login form must match the identity document Mongolia already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge E-Mongolia login at Ministry of Digital Development, Innovation and Communications and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
